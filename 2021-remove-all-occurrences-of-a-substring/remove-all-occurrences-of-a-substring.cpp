@@ -1,14 +1,9 @@
 class Solution {
 public:
     string removeOccurrences(string s, string part) {
-        string res = "";
-        int m = part.length();
-        for (char c : s) {
-            res.push_back(c);
-            if (res.length() >= m && res.substr(res.length() - m) == part) {
-                res.erase(res.length() - m);
-            }
+        while(s.length()>0 && s.find(part)<s.length()){
+            s.erase(s.find(part),part.length());
         }
-        return res;
+        return s;
     }
 };
