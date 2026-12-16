@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> findMissingAndRepeatedValues(vector<vector<int>>& grid) {
-        vector<int> ans;
+      vector<int> ans;
         unordered_set<int> s;
         int n=grid.size();
         int a,b;
@@ -19,6 +19,6 @@ public:
         expsum=(n*n)*(n*n+1)/2;
         b=expsum+a-actualsum;
         ans.push_back(b);
-        return ans;
+        return ans;  
     }
 };
